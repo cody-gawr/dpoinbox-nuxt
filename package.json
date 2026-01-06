@@ -1,0 +1,39 @@
+{
+  "name": "dpoinbox",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt",
+    "build": "nuxt build",
+    "start": "nuxt start",
+    "generate": "nuxt generate",
+    "lint:js": "eslint --ext .js,.vue --ignore-path .gitignore .",
+    "lint": "yarn lint:js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@hcaptcha/vue-hcaptcha": "^0.3.2",
+    "@sendgrid/mail": "^7.4.0",
+    "@vuikit/icons": "^0.8.1",
+    "body-parser": "^1.19.0",
+    "geoip-country": "^4.0.42",
+    "nuxt": "^2.14.0",
+    "uikit": "^3.5.9",
+    "vue-carousel": "^0.18.0",
+    "vue-debounce": "^3.0.1",
+    "vue-horizontal": "^0.8.12",
+    "vuikit": "^0.8.10"
+  },
+  "devDependencies": {
+    "@nuxtjs/eslint-config": "^3.1.0",
+    "@nuxtjs/eslint-module": "^2.0.0",
+    "@vue/test-utils": "^1.0.3",
+    "babel-core": "7.0.0-bridge.0",
+    "babel-eslint": "^10.1.0",
+    "babel-jest": "^26.1.0",
+    "eslint": "^7.5.0",
+    "eslint-plugin-nuxt": "^1.0.0",
+    "jest": "^26.1.0",
+    "vue-jest": "^3.0.4"
+  }
+}
